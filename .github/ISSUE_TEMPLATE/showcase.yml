@@ -1,0 +1,56 @@
+name: Showcase Submission / 网站展示提交
+description: Submit your website built with Astro Plain to the README showcase / 提交你使用 Astro Plain 搭建的网站
+title: "[Showcase]: "
+labels: ["showcase"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for using **Astro Plain**! Fill out the form below to submit your website to the README showcase.
+        感谢使用 **Astro Plain**！请填写以下信息提交你的网站。
+
+  - type: input
+    id: site_name
+    attributes:
+      label: Website Name / 网站名称
+      description: Display name of your website
+      placeholder: "e.g. My Blog"
+    validations:
+      required: true
+
+  - type: input
+    id: site_url
+    attributes:
+      label: Website URL / 网站地址
+      description: Must be a publicly accessible HTTPS URL
+      placeholder: "https://example.com"
+    validations:
+      required: true
+
+  - type: input
+    id: description
+    attributes:
+      label: Short Description / 一句话简介
+      description: A brief one-line description of your website
+      placeholder: "Personal blog about web development and design"
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Author / GitHub (Optional / 可选)
+      description: Your name or GitHub handle (e.g. @username)
+      placeholder: "@username"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations / 提交确认
+      options:
+        - label: This website is built with Astro Plain and is publicly accessible. / 该网站基于 Astro Plain 搭建，且当前可公开访问。
+          required: true
+        - label: The website content complies with applicable laws. / 网站内容符合法律法规。
+          required: true

@@ -32,7 +32,7 @@
 1. リポジトリをクローン：
 
    ```bash
-   git clone https://github.com/Aaakul/astro-plain.git
+   git clone https://github.com/aaakul/astro-plain.git
    cd astro-plain
    ```
 
@@ -169,7 +169,7 @@ language: "zh-Hans" # 必須：言語コード
 website: "https://example.com"
 image: "@/assets/project-preview.png"
 link:
-  github: "https://github.com/Aaakul/astro-plain"
+  github: "https://github.com/aaakul/astro-plain"
 ---
 本文内容...
 ```
@@ -204,6 +204,19 @@ link:
    - **環境変数**：`SITE_URL` をデプロイ後のドメイン（例：`https://example.pages.dev`）に設定し、必要に応じて Disqus や Clarity 関連の変数を設定します。
 
 4. 保存してデプロイします。以降 `main` ブランチにプッシュ（Push）するたびに自動的にビルドとデプロイが行われます。
+
+## ショーケース
+
+**Astro Plain** を使用して構築されたウェブサイト：
+
+| サイト                                                 | 概要                       | 作者                                 |
+| :----------------------------------------------------- | :------------------------- | :----------------------------------- |
+| [Astro Plain Demo](https://astro-plain-demo.pages.dev) | Astro Plain 公式デモサイト | [@aaakul](https://github.com/aaakul) |
+
+ご自身のサイトを掲載したい場合は、公開アクセス可能かつ適切なコンテンツであることを確認のうえ、以下のいずれかの方法でご応募ください：
+
+- **Issue から応募**：[ショーケース応募フォーム](https://github.com/aaakul/astro-plain/issues/new?template=showcase.yml) に必要事項を入力して送信してください。
+- **Pull Request から応募**：上記の表に同じ形式で 1 行追加し、PR を作成してください。
 
 ## オープンソースライセンス
 

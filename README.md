@@ -32,7 +32,7 @@ A minimalist multilingual static blog template built on [Astro](https://astro.bu
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Aaakul/astro-plain.git
+   git clone https://github.com/aaakul/astro-plain.git
    cd astro-plain
    ```
 
@@ -169,7 +169,7 @@ language: "zh-Hans" # Required: language code
 website: "https://example.com"
 image: "@/assets/project-preview.png"
 link:
-  github: "https://github.com/Aaakul/astro-plain"
+  github: "https://github.com/aaakul/astro-plain"
 ---
 Body content...
 ```
@@ -204,6 +204,19 @@ The project outputs pure static files upon build completion, with the output dir
    - **Environment variables**: Set `SITE_URL` to the domain after deployment (e.g., `https://example.pages.dev`), and configure Disqus and Clarity variables as needed.
 
 4. Save and deploy. Any subsequent push to the `main` branch will automatically trigger a new build and deployment.
+
+## Showcase
+
+Websites built with **Astro Plain**:
+
+| Site                                                   | Description                       | Author                               |
+| :----------------------------------------------------- | :-------------------------------- | :----------------------------------- |
+| [Astro Plain Demo](https://astro-plain-demo.pages.dev) | Official live demo of Astro Plain | [@aaakul](https://github.com/aaakul) |
+
+Want to add your website here? You can submit it in either way (as long as the site is publicly accessible and has compliant content):
+
+- **Via Issue**: Fill out the [Showcase Submission form](https://github.com/aaakul/astro-plain/issues/new?template=showcase.yml).
+- **Via Pull Request**: Add a row to the table above following the same format and open a PR.
 
 ## License
 

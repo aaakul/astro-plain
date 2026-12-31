@@ -32,7 +32,7 @@
 1. 克隆仓库：
 
    ```bash
-   git clone https://github.com/Aaakul/astro-plain.git
+   git clone https://github.com/aaakul/astro-plain.git
    cd astro-plain
    ```
 
@@ -169,7 +169,7 @@ language: "zh-Hans" # 必须：语言代码
 website: "https://example.com"
 image: "@/assets/project-preview.png"
 link:
-  github: "https://github.com/Aaakul/astro-plain"
+  github: "https://github.com/aaakul/astro-plain"
 ---
 正文内容...
 ```
@@ -204,6 +204,19 @@ link:
    - **环境变量**：设置 `SITE_URL` 为部署后的域名（如 `https://example.pages.dev`），按需配置 Disqus 和 Clarity 相关变量。
 
 4. 保存并部署。后续每次向 `main` 分支推送（Push）代码时，均会自动触发构建与部署。
+
+## 网站展示
+
+以下网站基于 **Astro Plain** 搭建：
+
+| 网站                                                   | 简介                         | 作者                                 |
+| :----------------------------------------------------- | :--------------------------- | :----------------------------------- |
+| [Astro Plain Demo](https://astro-plain-demo.pages.dev) | Astro Plain 官方在线示例站点 | [@aaakul](https://github.com/aaakul) |
+
+欢迎推荐你自己的网站！只要站点可公开访问且内容合规，可以通过以下任意一种方式提交：
+
+- **通过 Issue 提交**：填写 [网站展示提交表单](https://github.com/aaakul/astro-plain/issues/new?template=showcase.yml)。
+- **通过 Pull Request 提交**：参照上方表格格式添加一行记录后发起 PR。
 
 ## 开源协议
 
